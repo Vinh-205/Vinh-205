@@ -116,7 +116,7 @@ Những repo dưới đây được thực hiện trong các môn học, giúp m
   <a href="https://github.com/Vinh-205/Motion"><img src="assets/project-motion.svg" width="390" alt="Motion — ứng dụng giám sát dấu hiệu té ngã và hỗ trợ SOS. Mở repository." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Vinh-205/Anti-theft"><img src="assets/project-anti-theft.svg" width="390" alt="Anti-theft — bài thực hành cảnh báo chuyển động bằng cảm biến. Mở repository." /></a>
+  <a href="https://github.com/Vinh-205/Anti-theft"><img src="assets/project-anti-theft.svg" width="390" alt="Anti-theft — bài thực hành cảnh báo chống trộm bằng cảm biến chuyển động. Mở repository." /></a>
 </p>
 
 <details>
@@ -127,7 +127,7 @@ Những repo dưới đây được thực hiện trong các môn học, giúp m
 | **[Specialized-Project-DACN](https://github.com/Vinh-205/Specialized-Project-DACN)** · Đồ án chuyên ngành | Quản lý chẩn đoán và giải pháp sự cố máy tính. | Ứng dụng ASP.NET Core MVC, dữ liệu SQL Server và tích hợp mô hình AI hỗ trợ xử lý sự cố. |
 | **[Roll-Call](https://github.com/Vinh-205/Roll-Call)** | Ứng dụng điểm danh sinh viên. | Phân quyền Admin / Giảng viên / Sinh viên; điểm danh QR kết hợp GPS; quy trình gửi và duyệt giải trình. |
 | **[Motion](https://github.com/Vinh-205/Motion)** | Ứng dụng giám sát dấu hiệu té ngã và hỗ trợ SOS trên Android. | Luồng phát hiện → xác nhận → cảnh báo; liên hệ khẩn cấp; kết nối ứng dụng với backend. |
-| **[Anti-theft](https://github.com/Vinh-205/Anti-theft)** | Bài thực hành cảnh báo chuyển động bằng cảm biến. | Dữ liệu gia tốc, ngưỡng phát hiện, trạng thái cảnh báo và giao diện Flutter. |
+| **[Anti-theft](https://github.com/Vinh-205/Anti-theft)** | Bài thực hành cảnh báo chống trộm bằng cảm biến chuyển động. | Dữ liệu gia tốc, ngưỡng phát hiện, trạng thái cảnh báo và giao diện Flutter. |
 
 </details>
 
