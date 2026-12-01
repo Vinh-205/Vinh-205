@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  📞 <a href="tel:+84979190927">0979 190 927</a> ·
+  📞 0979 190 927 ·
   <a href="mailto:tuanvinh05062005@gmail.com">Email</a> ·
   <a href="https://zalo.me/0979190927">Zalo</a> ·
   <a href="https://wa.me/84979190927">WhatsApp</a>
@@ -143,14 +143,14 @@ Mình tiếp cận các công nghệ theo nhu cầu dự án; trọng tâm của
 ## 04 / Next chapter — Cùng kết nối nhé!
 
 <p align="center">
-  <a href="tel:+84979190927"><img src="assets/contact-comic.svg" width="720" alt="Liên hệ Vĩnh: 0979 190 927 — Phone, Zalo, WhatsApp. Nhấn để gọi." /></a>
+  <a href="https://zalo.me/0979190927"><img src="assets/contact-comic.svg" width="720" alt="Liên hệ Vĩnh: 0979 190 927 — Phone, Zalo, WhatsApp. Mở Zalo." /></a>
 </p>
 
 Mình có thể tham gia dự án ở vai trò **System Analyst, Business Analyst (BA) hoặc Tester**. Rất vui được trao đổi về nghiệp vụ, thiết kế hệ thống và kiểm thử những ứng dụng giải quyết nhu cầu thực tế.
 
 | Kênh | Kết nối với mình |
 | :--- | :--- |
-| **Phone** | [0979 190 927](tel:+84979190927) |
+| **Phone** | 0979 190 927 |
 | **Email** | [tuanvinh05062005@gmail.com](mailto:tuanvinh05062005@gmail.com) |
 | **Zalo** | [0979 190 927](https://zalo.me/0979190927) |
 | **WhatsApp** | [+84 979 190 927](https://wa.me/84979190927) |
