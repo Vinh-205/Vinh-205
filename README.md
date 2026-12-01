@@ -27,7 +27,6 @@
   <a href="#ve-minh">Về mình</a> ·
   <a href="#cach-minh-lam-viec">Kỹ năng & vai trò</a> ·
   <a href="#repo-ca-nhan">Repo cá nhân</a> ·
-  <a href="https://tuanvinh05062005.topfolio.net/">Portfolio</a> ·
   <a href="#ket-noi">Kết nối</a>
 </p>
 
