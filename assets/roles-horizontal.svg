@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="174" viewBox="0 0 900 174" role="img" aria-labelledby="title">
+<title id="title">System Analyst · Business Analyst · Tester — các vai trò mình có thể đảm nhiệm</title>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#241e1a" opacity=".13"/></pattern></defs>
+
+<g transform="translate(0 0)">
+<path d="M13 15H295V169H13Z" fill="#241e1a"/>
+<path d="M4 5L283 2L287 156L8 163Z" fill="#f3c56b" stroke="#241e1a" stroke-width="3"/>
+<path d="M214 4H283L287 156H200Z" fill="url(#dots)"/>
+<g fill="#241e1a" font-family="Arial,sans-serif" font-weight="700"><text x="22" y="55" font-size="34">System</text><text x="22" y="95" font-size="34">Analyst</text></g>
+<text x="23" y="135" fill="#241e1a" font-family="Arial,sans-serif" font-size="20">Use case · Dữ liệu</text>
+<circle cx="239" cy="52" r="28" fill="#241e1a"/>
+<circle class="motion" cx="239" cy="52" r="32" fill="none" stroke="#241e1a" stroke-width="1.5" stroke-dasharray="12 8"><animateTransform attributeName="transform" type="rotate" from="0 239 52" to="360 239 52" dur="18s" repeatCount="indefinite"/></circle>
+<text x="239" y="59" text-anchor="middle" fill="#fbf3e8" font-family="Arial,sans-serif" font-size="22" font-weight="700">SA</text>
+<path class="motion" d="M23 146H262" fill="none" stroke="#241e1a" stroke-width="2" stroke-dasharray="34 205"><animate attributeName="stroke-dashoffset" values="0;-239" dur="6s" repeatCount="indefinite"/></path>
+</g>
+<g transform="translate(300 0)">
+<path d="M13 15H295V169H13Z" fill="#241e1a"/>
+<path d="M4 5L283 2L287 156L8 163Z" fill="#d3c2e5" stroke="#241e1a" stroke-width="3"/>
+<path d="M214 4H283L287 156H200Z" fill="url(#dots)"/>
+<g fill="#241e1a" font-family="Arial,sans-serif" font-weight="700"><text x="22" y="55" font-size="34">Business</text><text x="22" y="95" font-size="34">Analyst</text></g>
+<text x="23" y="135" fill="#241e1a" font-family="Arial,sans-serif" font-size="20">Nghiệp vụ · Yêu cầu</text>
+<circle cx="239" cy="52" r="28" fill="#241e1a"/>
+<circle class="motion" cx="239" cy="52" r="32" fill="none" stroke="#241e1a" stroke-width="1.5" stroke-dasharray="12 8"><animateTransform attributeName="transform" type="rotate" from="0 239 52" to="360 239 52" dur="18s" repeatCount="indefinite"/></circle>
+<text x="239" y="59" text-anchor="middle" fill="#fbf3e8" font-family="Arial,sans-serif" font-size="22" font-weight="700">BA</text>
+<path class="motion" d="M23 146H262" fill="none" stroke="#241e1a" stroke-width="2" stroke-dasharray="34 205"><animate attributeName="stroke-dashoffset" values="0;-239" dur="7s" repeatCount="indefinite"/></path>
+</g>
+<g transform="translate(600 0)">
+<path d="M13 15H295V169H13Z" fill="#241e1a"/>
+<path d="M4 5L283 2L287 156L8 163Z" fill="#fbf3e8" stroke="#241e1a" stroke-width="3"/>
+<path d="M214 4H283L287 156H200Z" fill="url(#dots)"/>
+<g fill="#241e1a" font-family="Arial,sans-serif" font-weight="700"><text x="22" y="55" font-size="34">Software</text><text x="22" y="95" font-size="34">Tester</text></g>
+<text x="23" y="135" fill="#241e1a" font-family="Arial,sans-serif" font-size="20">Test case · Ghi lỗi</text>
+<circle cx="239" cy="52" r="28" fill="#241e1a"/>
+<circle class="motion" cx="239" cy="52" r="32" fill="none" stroke="#241e1a" stroke-width="1.5" stroke-dasharray="12 8"><animateTransform attributeName="transform" type="rotate" from="0 239 52" to="360 239 52" dur="18s" repeatCount="indefinite"/></circle>
+<text x="239" y="59" text-anchor="middle" fill="#fbf3e8" font-family="Arial,sans-serif" font-size="15" font-weight="700">TEST</text>
+<path class="motion" d="M23 146H262" fill="none" stroke="#241e1a" stroke-width="2" stroke-dasharray="34 205"><animate attributeName="stroke-dashoffset" values="0;-239" dur="8s" repeatCount="indefinite"/></path>
+</g></svg>

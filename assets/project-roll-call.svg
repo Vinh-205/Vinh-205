@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="260" viewBox="0 0 460 260" role="img" aria-labelledby="title">
+<title id="title">Roll-Call — Điểm danh sinh viên. QR / GPS / PHÂN QUYỀN</title>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#241e1a" opacity=".13"/></pattern></defs>
+
+<path d="M14 14H456V256H14Z" fill="#241e1a"/>
+<path d="M4 4L445 2L450 245L7 249Z" fill="#d3c2e5" stroke="#241e1a" stroke-width="4"/>
+<path d="M258 3H445L450 245H400Z" fill="url(#dots)"/>
+<g font-family="Arial,sans-serif" fill="#241e1a"><text x="26" y="41" font-size="17" font-weight="700">COURSE PROJECT / 02</text>
+<text x="25" y="126" font-family="Georgia,serif" font-style="italic" font-size="51" font-weight="700">Roll-Call</text>
+<text x="27" y="169" font-size="26">Điểm danh sinh viên</text>
+<text x="27" y="214" font-size="19" font-weight="700">QR / GPS / PHÂN QUYỀN</text>
+<text x="402" y="225" font-size="32">↗</text></g>
+<g fill="#241e1a"><path d="M345 36H374V65H345ZM382 36H411V65H382ZM345 73H374V102H345ZM385 75H396V86H385ZM399 89H412V102H399Z"/>
+<path class="motion" d="M336 35H419" stroke="#fbf3e8" stroke-width="4"><animateTransform attributeName="transform" type="translate" values="0 0;0 70;0 0" dur="4s" repeatCount="indefinite"/></path></g>
+<path class="motion" d="M27 234H375" stroke="#241e1a" stroke-width="2" stroke-dasharray="50 298"><animate attributeName="stroke-dashoffset" values="0;-348" dur="7s" repeatCount="indefinite"/></path>
+</svg>

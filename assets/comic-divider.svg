@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="42" viewBox="0 0 900 42" role="img" aria-labelledby="title">
+<title id="title">Phân cách trang truyện manga</title>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#241e1a" opacity=".13"/></pattern></defs>
+
+<path d="M12 23L300 21L329 9L352 31L375 20H888" fill="none" stroke="#241e1a" stroke-width="3"/>
+<path d="M12 23L300 21L329 9L352 31L375 20H888" fill="none" stroke="#d3c2e5" stroke-width="1.5"/>
+<path class="motion" d="M12 23L300 21L329 9L352 31L375 20H888" fill="none" stroke="#f3c56b" stroke-width="3" stroke-dasharray="55 850"><animate attributeName="stroke-dashoffset" values="0;-905" dur="8s" repeatCount="indefinite"/></path>
+<g transform="translate(780 21)"><g class="motion"><animateTransform attributeName="transform" type="rotate" values="-12;12;-12" dur="6s" repeatCount="indefinite"/>
+<path d="M0 -13L4 -4L13 0L4 4L0 13L-4 4L-13 0L-4 -4Z" fill="#f3c56b" stroke="#241e1a" stroke-width="1.5"/></g></g><g transform="translate(817 21)"><g class="motion"><animateTransform attributeName="transform" type="rotate" values="-12;12;-12" dur="7s" repeatCount="indefinite"/>
+<path d="M0 -8L4 -4L8 0L4 4L0 8L-4 4L-8 0L-4 -4Z" fill="#d3c2e5" stroke="#241e1a" stroke-width="1.5"/></g></g>
+</svg>

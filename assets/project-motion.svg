@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="260" viewBox="0 0 460 260" role="img" aria-labelledby="title">
+<title id="title">Motion — Dấu hiệu té ngã &amp; SOS. CẢM BIẾN / CẢNH BÁO</title>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#241e1a" opacity=".13"/></pattern></defs>
+
+<path d="M14 14H456V256H14Z" fill="#241e1a"/>
+<path d="M4 4L445 2L450 245L7 249Z" fill="#241e1a" stroke="#241e1a" stroke-width="4"/>
+<path d="M258 3H445L450 245H400Z" fill="url(#dots)"/>
+<g font-family="Arial,sans-serif" fill="#fbf3e8"><text x="26" y="41" font-size="17" font-weight="700">COURSE PROJECT / 03</text>
+<text x="25" y="126" font-family="Georgia,serif" font-style="italic" font-size="51" font-weight="700">Motion</text>
+<text x="27" y="169" font-size="26">Dấu hiệu té ngã &amp; SOS</text>
+<text x="27" y="214" font-size="19" font-weight="700">CẢM BIẾN / CẢNH BÁO</text>
+<text x="402" y="225" font-size="32">↗</text></g>
+<path d="M320 69H342L352 47L366 91L381 32L397 69H422" fill="none" stroke="#f3c56b" stroke-width="4" stroke-linejoin="round"/>
+<circle class="motion" r="5" fill="#d3c2e5"><animateMotion path="M320 69H342L352 47L366 91L381 32L397 69H422" dur="4s" repeatCount="indefinite"/></circle>
+<path class="motion" d="M27 234H375" stroke="#f3c56b" stroke-width="2" stroke-dasharray="50 298"><animate attributeName="stroke-dashoffset" values="0;-348" dur="7s" repeatCount="indefinite"/></path>
+</svg>

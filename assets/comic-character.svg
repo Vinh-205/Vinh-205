@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="title">
+<title id="title">Vĩnh — Sinh viên ngành Công nghệ thông tin, chuyên ngành Hệ thống thông tin.</title>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#241e1a" opacity=".13"/></pattern></defs>
+
+<path d="M15 17L879 12L889 238L20 247Z" fill="#241e1a"/>
+<path d="M5 7L869 2L879 228L10 237Z" fill="#fbf3e8" stroke="#241e1a" stroke-width="4"/>
+<path d="M5 7L287 5L253 233L10 237Z" fill="#d3c2e5" stroke="#241e1a" stroke-width="3"/>
+<path d="M5 7L287 5L253 233L10 237Z" fill="url(#dots)"/>
+<path d="M29 25H240L229 58H20Z" fill="#241e1a"/>
+<g font-family="Arial,sans-serif"><text x="35" y="48" fill="#fbf3e8" font-size="18" font-weight="700">CHARACTER FILE / 01</text>
+<text x="28" y="143" fill="#241e1a" font-family="Georgia,serif" font-size="76" font-weight="700" font-style="italic">VĨNH</text>
+<text x="34" y="194" font-size="24" font-weight="700" fill="#241e1a">@VINH-205</text>
+<path d="M303 32L839 26L847 83L298 90Z" fill="#f3c56b"/>
+<text x="319" y="66" fill="#241e1a" font-size="28" font-weight="700">Vui vẻ. Hòa đồng. Lạc quan.</text>
+<text x="308" y="124" fill="#241e1a" font-size="27">Sinh viên ngành</text>
+<text x="308" y="165" fill="#241e1a" font-size="34" font-weight="700">Công nghệ thông tin</text>
+<text x="308" y="210" fill="#241e1a" font-size="26">Chuyên ngành: Hệ thống thông tin</text></g>
+<path class="motion" d="M305 179H801" stroke="#f3c56b" stroke-width="4" stroke-dasharray="65 431"><animate attributeName="stroke-dashoffset" values="0;-496" dur="7s" repeatCount="indefinite"/></path>
+<g transform="translate(821 197)"><g class="motion"><animateTransform attributeName="transform" type="rotate" values="-12;12;-12" dur="6s" repeatCount="indefinite"/>
+<path d="M0 -17L4 -4L17 0L4 4L0 17L-4 4L-17 0L-4 -4Z" fill="#d3c2e5" stroke="#241e1a" stroke-width="1.5"/></g></g>
+<path d="M209 0L271 4L264 25L202 21Z" fill="#f3c56b" fill-opacity=".7"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" role="img" aria-labelledby="title">
+<title id="title">Đồ án chuyên ngành — Quản lý chẩn đoán và giải pháp sự cố máy tính</title>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#241e1a" opacity=".13"/></pattern></defs>
+
+<path d="M15 15H894V231H15Z" fill="#241e1a"/>
+<path d="M4 5L882 2L886 220L8 226Z" fill="#f3c56b" stroke="#241e1a" stroke-width="4"/>
+<path d="M701 4H882L886 220H662Z" fill="url(#dots)"/>
+<path d="M25 22H547L535 59H20Z" fill="#241e1a"/>
+<g font-family="Arial,sans-serif"><text x="34" y="47" font-size="20" font-weight="700" fill="#fbf3e8">ĐỒ ÁN CHUYÊN NGÀNH / FEATURED PROJECT</text>
+<text x="28" y="109" font-size="39" font-weight="700" fill="#241e1a">Quản lý sự cố máy tính</text>
+<text x="30" y="152" font-size="27" fill="#241e1a">Chẩn đoán · Giải pháp xử lý · Tích hợp AI</text>
+<text x="31" y="196" font-size="22" font-weight="700" fill="#241e1a">ASP.NET CORE / SQL SERVER / ONNX / ML.NET</text></g>
+<g fill="#fbf3e8" stroke="#241e1a" stroke-width="3"><path d="M731 93H823M731 93V162H823" fill="none"/><rect x="711" y="77" width="43" height="35"/><rect x="807" y="77" width="43" height="35"/><rect x="807" y="145" width="43" height="35"/></g>
+<circle class="motion" r="6" fill="#241e1a"><animateMotion path="M731 93V162H823" dur="4s" repeatCount="indefinite"/></circle>
+<path class="motion" d="M29 209H649" stroke="#241e1a" stroke-width="2" stroke-dasharray="80 540"><animate attributeName="stroke-dashoffset" values="0;-620" dur="7s" repeatCount="indefinite"/></path>
+<g transform="translate(834 39)"><g class="motion"><animateTransform attributeName="transform" type="rotate" values="-12;12;-12" dur="6s" repeatCount="indefinite"/>
+<path d="M0 -15L4 -4L15 0L4 4L0 15L-4 4L-15 0L-4 -4Z" fill="#d3c2e5" stroke="#241e1a" stroke-width="1.5"/></g></g>
+</svg>

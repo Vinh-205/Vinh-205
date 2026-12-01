@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="146" viewBox="0 0 1200 146" role="img" aria-labelledby="title">
+<title id="title">Next chapter: Better systems. Vinh-205 — Understand. Design. Verify.</title><style>.still{display:none}@media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}}</style>
+<defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d3c2e5" opacity=".25"/></pattern></defs>
+<path d="M3 3H1197V143H3Z" fill="#241e1a" stroke="#241e1a" stroke-width="6"/>
+<path d="M840 4H1196V142H780Z" fill="url(#dots)"/>
+<path d="M34 27H186L178 53H26Z" fill="#f3c56b"/>
+<text x="42" y="45" fill="#241e1a" font-family="Arial,sans-serif" font-weight="700" font-size="15">NEXT CHAPTER</text>
+<text x="30" y="105" fill="#fbf3e8" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="48">Better systems.</text>
+<g fill="#d3c2e5" font-family="Arial,sans-serif" text-anchor="end"><text x="1163" y="64" font-size="22" font-weight="700">VINH-205</text><text x="1163" y="96" font-size="18">UNDERSTAND. DESIGN. VERIFY.</text></g>
+<path class="motion" d="M33 124H1165" stroke="#f3c56b" stroke-width="2" stroke-dasharray="90 1042" opacity=".8"><animate attributeName="stroke-dashoffset" values="0;-1132" dur="7s" repeatCount="indefinite"/></path>
+<g class="motion" fill="#f3c56b"><path d="M565 47L568 58L579 61L568 64L565 75L562 64L551 61L562 58Z"><animateTransform attributeName="transform" type="rotate" values="-8 565 61;8 565 61;-8 565 61" dur="6s" repeatCount="indefinite"/></path><path d="M608 81L610 88L617 90L610 92L608 99L606 92L599 90L606 88Z"><animate attributeName="opacity" values=".4;1;.4" dur="4s" repeatCount="indefinite"/></path></g>
+</svg>
