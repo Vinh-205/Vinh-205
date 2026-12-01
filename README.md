@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  📞 0979 190 927 ·
+  📞 <a href="#ket-noi">0979 190 927</a> ·
   <a href="mailto:tuanvinh05062005@gmail.com">Email</a> ·
   <a href="https://zalo.me/0979190927">Zalo</a> ·
   <a href="https://wa.me/84979190927">WhatsApp</a>
@@ -116,7 +116,7 @@ Những repo dưới đây được thực hiện trong các môn học, giúp m
   <a href="https://github.com/Vinh-205/Motion"><img src="assets/project-motion.svg" width="390" alt="Motion — ứng dụng giám sát dấu hiệu té ngã và hỗ trợ SOS. Mở repository." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Vinh-205/Anti-theft"><img src="assets/project-anti-theft.svg" width="390" alt="Anti-theft — bài thực hành cảnh báo chống trộm bằng cảm biến chuyển động. Mở repository." /></a>
+  <a href="https://github.com/Vinh-205/Anti-theft"><img src="assets/project-anti-theft-chong-trom.svg" width="390" alt="Anti-theft — bài thực hành cảnh báo chống trộm bằng cảm biến chuyển động. Mở repository." /></a>
 </p>
 
 <details>
