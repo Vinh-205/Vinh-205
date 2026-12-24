@@ -20,7 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="https://vihx.online/en/"><strong>Portfolio: vihx.online</strong></a><br />
+  <a href="https://vihx.online/en/"><strong>Portfolio: vihx.online</strong></a> ·
+  <a href="https://vihx.online/cv/Truong-Tuan-Vinh-CV-EN.pdf"><strong>View CV (PDF)</strong></a><br />
   <a href="mailto:tuanvinh05062005@gmail.com">tuanvinh05062005@gmail.com</a> ·
   <a href="https://zalo.me/0979190927">Zalo 0979 190 927</a> ·
   <a href="https://wa.me/84979190927">WhatsApp</a>
