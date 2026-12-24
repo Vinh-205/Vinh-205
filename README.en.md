@@ -29,13 +29,13 @@
 <h2><img src="assets/title-orbit-en.svg" height="38" alt="Project Orbit" /></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-projects-en-dark.svg" /><img src="assets/orbit-projects-en.svg" width="100%" alt="IT Helpdesk at the centre, with Roll-Call, Motion and VeilNet VPN in orbit." /></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/orbit-projects-m-en-dark.svg" /><source media="(max-width: 600px)" srcset="assets/orbit-projects-m-en.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-projects-en-dark.svg" /><img src="assets/orbit-projects-en.svg" width="100%" alt="IT Helpdesk at the centre, with Roll-Call, Motion and VeilNet VPN in orbit." /></picture>
 </p>
 
 <h2><img src="assets/title-process-en.svg" height="38" alt="Core Competencies" /></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-skills-en-dark.svg" /><img src="assets/orbit-skills-en.svg" width="100%" alt="Analysis: UML, Use Cases, Business Rules. Design: Database Design, UI/UX Design. Development: Full-stack Web, Mobile App. Testing: Functional Testing, Access Control, Validation." /></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/orbit-skills-m-en-dark.svg" /><source media="(max-width: 600px)" srcset="assets/orbit-skills-m-en.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-skills-en-dark.svg" /><img src="assets/orbit-skills-en.svg" width="100%" alt="Analysis: UML, Use Cases, Business Rules. Design: Database Design, UI/UX Design. Development: Full-stack Web, Mobile App. Testing: Functional Testing, Access Control, Validation." /></picture>
 </p>
 
 <p align="center">
@@ -61,13 +61,13 @@
 <h2><img src="assets/title-helpdesk-en.svg" height="38" alt="Specialized Project: IT Helpdesk" /></h2>
 
 <p align="center">
-  <a href="https://github.com/Vinh-205/Specialized-Project-DACN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-helpdesk-en-dark.svg" /><img src="assets/orbit-helpdesk-en.svg" width="100%" alt="IT Helpdesk: a repair ticket moves through Waiting, Inspecting, Repairing and Completed. Open the source code." /></picture></a>
+  <a href="https://github.com/Vinh-205/Specialized-Project-DACN"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/orbit-helpdesk-m-en-dark.svg" /><source media="(max-width: 600px)" srcset="assets/orbit-helpdesk-m-en.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-helpdesk-en-dark.svg" /><img src="assets/orbit-helpdesk-en.svg" width="100%" alt="IT Helpdesk: a repair ticket moves through Waiting, Inspecting, Repairing and Completed. Open the source code." /></picture></a>
 </p>
 
 Computer repair management system with **AI-assisted fault code suggestions**. **Individual project** covering analysis, design, development and testing.
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-rules-en-dark.svg" /><img src="assets/orbit-rules-en.svg" width="100%" alt="Four tested business rules. Inventory control: blocks issue when stock is short. Access control: only assigned staff confirm the cause. Re-test evidence: required before confirming the cause. Single review: submitted reviews are final." /></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/orbit-rules-m-en-dark.svg" /><source media="(max-width: 600px)" srcset="assets/orbit-rules-m-en.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-rules-en-dark.svg" /><img src="assets/orbit-rules-en.svg" width="100%" alt="Four tested business rules. Inventory control: parts issue blocked when stock is short. Access control: only assigned staff confirm the cause. Re-test evidence: required before confirming the cause. Single review: submitted reviews are final." /></picture>
 </p>
 
 <p align="center">
@@ -87,9 +87,9 @@ Computer repair management system with **AI-assisted fault code suggestions**. *
 <h2><img src="assets/title-others-en.svg" height="38" alt="Other Projects" /></h2>
 
 <p align="center">
-  <a href="https://github.com/MinhVu309/veilnet-vpn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-veilnet-en-dark.svg" /><img src="assets/orbit-veilnet-en.svg" width="270" alt="VeilNet VPN: packets travel along a ring around the planet. Open the source code." /></picture></a>
   <a href="https://github.com/Vinh-205/Motion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-motion-en-dark.svg" /><img src="assets/orbit-motion-en.svg" width="270" alt="Motion: fall detection and SOS. Open the source code." /></picture></a>
   <a href="https://github.com/Vinh-205/Roll-Call"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-roll-call-en-dark.svg" /><img src="assets/orbit-roll-call-en.svg" width="270" alt="Roll-Call: attendance by QR and GPS. Open the source code." /></picture></a>
+  <a href="https://github.com/MinhVu309/veilnet-vpn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-veilnet-en-dark.svg" /><img src="assets/orbit-veilnet-en.svg" width="270" alt="VeilNet VPN: packets travel along a ring around the planet. Open the source code." /></picture></a>
 </p>
 
 - **Motion** · Flutter, Node.js · **Built by me** · [Android Test Build](https://github.com/Vinh-205/Motion/releases/tag/v1.1.6-test.12)
