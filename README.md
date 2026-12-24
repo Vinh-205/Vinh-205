@@ -11,7 +11,7 @@
 
 <p align="center">
   <strong>System Analyst / Business Analyst</strong><br />
-  Full-stack Development · UI/UX Design · Software Testing
+  Requirements Analysis · Database Design · Full-stack Development · UI/UX Design · Software Testing
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
 <h2><img src="assets/title-process.svg" height="38" alt="Năng lực chuyên môn" /></h2>
 
 <p align="center">
-  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/orbit-skills-m-dark.svg" /><source media="(max-width: 600px)" srcset="assets/orbit-skills-m.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-skills-dark.svg" /><img src="assets/orbit-skills.svg" width="100%" alt="Phân tích: UML, Use Case, Business Rules. Thiết kế: Database Design, UI/UX Design. Phát triển: Full-stack Web, Mobile App. Kiểm thử: Functional Testing, Access Control, Validation." /></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/orbit-skills-m-dark.svg" /><source media="(max-width: 600px)" srcset="assets/orbit-skills-m.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-skills-dark.svg" /><img src="assets/orbit-skills.svg" width="100%" alt="Phân tích: UML, Use Case, Business Rules. Thiết kế: Database Design, UI/UX Design. Phát triển: Full-stack Web, Mobile App. Kiểm thử: Functional, Authorization, Negative Testing." /></picture>
 </p>
 
 <p align="center">
@@ -73,7 +73,7 @@ Hệ thống quản lý sửa chữa máy tính, tích hợp **AI gợi ý mã l
 <p align="center">
   <a href="https://github.com/Vinh-205/Specialized-Project-DACN"><strong>Source Code</strong></a> ·
   <a href="https://github.com/Vinh-205/Specialized-Project-DACN/blob/main/KiemThu-HTTP/http_workflow_main.py">Test Script</a> ·
-  <a href="https://github.com/Vinh-205/Specialized-Project-DACN/blob/main/KiemThu-HTTP/ket_qua_http_source_chinh.json">Test Results: 56/56 Passed</a>
+  <a href="https://github.com/Vinh-205/Specialized-Project-DACN/blob/main/KiemThu-HTTP/ket_qua_http_source_chinh.json">HTTP Workflow Test: 56/56 Passed</a>
 </p>
 
 <p align="center">
