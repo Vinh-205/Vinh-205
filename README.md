@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  Sinh viên năm 4 Hệ thống thông tin, HUTECH · GPA 3.0/4.0 · Tiếng Anh B1<br />
+  Sinh viên năm 4 Hệ thống thông tin, HUTECH · GPA 3.0/4.0 · English B1<br />
   <strong>Đang tìm vị trí Intern / Fresher</strong>
 </p>
 
@@ -88,8 +88,8 @@ Website quản lý sửa chữa máy tính, có **AI gợi ý mã lỗi**. Mình
   <a href="https://github.com/Vinh-205/Roll-Call"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-roll-call-dark.svg" /><img src="assets/orbit-roll-call.svg" width="270" alt="Roll-Call: điểm danh bằng QR và GPS. Mở mã nguồn." /></picture></a>
 </p>
 
-- **Motion**, **mình tự xây dựng**, Flutter và Node.js. Có [bản cài thử cho Android](https://github.com/Vinh-205/Motion/releases/tag/v1.1.6-test.12).
-- **Roll-Call**, **mình tự xây dựng**, Flutter và TypeScript. Có [bản phát hành cho Android](https://github.com/Vinh-205/Roll-Call/releases/tag/v1.2.3).
+- **Motion**, **mình xây dựng**, Flutter và Node.js. Có [bản cài thử cho Android](https://github.com/Vinh-205/Motion/releases/tag/v1.1.6-test.12).
+- **Roll-Call**, **mình xây dựng**, Flutter và TypeScript. Có [bản phát hành cho Android](https://github.com/Vinh-205/Roll-Call/releases/tag/v1.2.3).
 - **VeilNet VPN**, **đồ án kết thúc học phần, nhóm 5 người**, Go và React. Mình làm [web quản trị](https://github.com/MinhVu309/veilnet-vpn/pull/58), [client mã hóa](https://github.com/MinhVu309/veilnet-vpn/pull/39) và [client Windows](https://github.com/MinhVu309/veilnet-vpn/pull/83).
 
 <p align="center"><a href="mailto:tuanvinh05062005@gmail.com"><strong>Viết cho mình qua email</strong></a> hoặc <a href="https://zalo.me/0979190927"><strong>nhắn Zalo</strong></a></p>

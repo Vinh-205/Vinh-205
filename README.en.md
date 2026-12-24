@@ -88,8 +88,8 @@ A computer repair management website with **AI-suggested fault codes**. I built 
   <a href="https://github.com/Vinh-205/Roll-Call"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-roll-call-en-dark.svg" /><img src="assets/orbit-roll-call-en.svg" width="270" alt="Roll-Call: attendance by QR and GPS. Open the source code." /></picture></a>
 </p>
 
-- **Motion**, **built on my own**, Flutter and Node.js. [Android test build](https://github.com/Vinh-205/Motion/releases/tag/v1.1.6-test.12) available.
-- **Roll-Call**, **built on my own**, Flutter and TypeScript. [Android release](https://github.com/Vinh-205/Roll-Call/releases/tag/v1.2.3) available.
+- **Motion**, **built by me**, Flutter and Node.js. [Android test build](https://github.com/Vinh-205/Motion/releases/tag/v1.1.6-test.12) available.
+- **Roll-Call**, **built by me**, Flutter and TypeScript. [Android release](https://github.com/Vinh-205/Roll-Call/releases/tag/v1.2.3) available.
 - **VeilNet VPN**, **final course project, team of 5**, Go and React. I built the [admin web](https://github.com/MinhVu309/veilnet-vpn/pull/58), the [encrypted client](https://github.com/MinhVu309/veilnet-vpn/pull/39) and the [Windows client](https://github.com/MinhVu309/veilnet-vpn/pull/83).
 
 <p align="center"><a href="mailto:tuanvinh05062005@gmail.com"><strong>Email me</strong></a> or <a href="https://zalo.me/0979190927"><strong>message me on Zalo</strong></a></p>
