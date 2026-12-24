@@ -1,163 +1,95 @@
-<!-- GitHub Profile README · Vinh-205 · Manga / Gen Z edition -->
-
-<p align="center">
-  <img src="assets/manga-banner-v2.png" width="100%" alt="Vinh-205 — Systems Analyst, Information Systems. Ảnh cá nhân bên biển hoàng hôn pha nét mực manga và collage vàng tím." />
-</p>
-
-<h1 align="center">Trương Tuấn Vĩnh 👋</h1>
-
-<p align="center">
-  <img src="assets/role-typewriter.svg" width="620" alt="Các vai trò mình có thể đảm nhiệm: Systems Analyst, Business Analyst và Software Tester." />
+<p align="right">
+  <a href="https://github.com/Vinh-205"><img src="assets/lang-vi-on.svg" height="36" alt="Tiếng Việt, đang xem" /></a>
+  <a href="https://github.com/Vinh-205/Vinh-205/blob/main/README.en.md"><img src="assets/lang-en-off.svg" height="36" alt="View in English" /></a>
 </p>
 
 <p align="center">
-  <strong>System Analyst · Business Analyst (BA) · Tester</strong><br />
-  Sinh viên ngành <strong>Công nghệ thông tin</strong><br />
-  Chuyên ngành <strong>Hệ thống thông tin · Information Systems</strong>
+  <img src="assets/banner-vinh.svg" width="100%" alt="Trương Tuấn Vĩnh, System Analyst, Business Analyst. Ảnh chân dung mặc vest, ngược sáng trước một hành tinh." />
+</p>
+
+<h1 align="center">Trương Tuấn Vĩnh</h1>
+
+<p align="center">
+  <strong>System Analyst / Business Analyst</strong><br />
+  Làm được full stack, thiết kế giao diện và kiểm thử
 </p>
 
 <p align="center">
-  📞 <a href="#ket-noi">0979 190 927</a> ·
-  <a href="mailto:tuanvinh05062005@gmail.com">Email</a> ·
-  <a href="https://zalo.me/0979190927">Zalo</a> ·
+  Sinh viên năm 4 Hệ thống thông tin, HUTECH · GPA 3.0/4.0 · Tiếng Anh B1<br />
+  <strong>Đang tìm vị trí Intern / Fresher</strong>
+</p>
+
+<p align="center">
+  <a href="https://vihx.online/"><strong>Portfolio: vihx.online</strong></a><br />
+  <a href="mailto:tuanvinh05062005@gmail.com">tuanvinh05062005@gmail.com</a> ·
+  <a href="https://zalo.me/0979190927">Zalo 0979 190 927</a> ·
   <a href="https://wa.me/84979190927">WhatsApp</a>
 </p>
 
-<p align="center">
-  <a href="#ve-minh">Về mình</a> ·
-  <a href="#cach-minh-lam-viec">Kỹ năng & vai trò</a> ·
-  <a href="#repo-ca-nhan">Repo cá nhân</a> ·
-  <a href="#ket-noi">Kết nối</a>
-</p>
-
-<img src="assets/comic-divider.svg" width="100%" alt="Phân cách trang truyện manga với đường sáng chuyển động." />
-
-<a id="ve-minh"></a>
-## 01 / Character file — Về mình
+<h2><img src="assets/title-orbit.svg" height="38" alt="Quỹ đạo dự án" /></h2>
 
 <p align="center">
-  <img src="assets/comic-character.svg" width="900" alt="Vĩnh — Vui vẻ, hòa đồng, lạc quan. Sinh viên ngành Công nghệ thông tin, chuyên ngành Hệ thống thông tin." />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-projects-dark.svg" /><img src="assets/orbit-projects.svg" width="100%" alt="Đồ án IT Helpdesk ở trung tâm, các dự án Roll-Call, Motion và VeilNet VPN quay quanh." /></picture>
 </p>
 
-Mình là **Trương Tuấn Vĩnh**, bạn có thể gọi mình là **Vĩnh**. Mình vui vẻ, hòa đồng và luôn cố gắng nhìn nhận mọi việc với tinh thần lạc quan. Mình thích lắng nghe, trao đổi ý tưởng và cùng mọi người tìm cách tháo gỡ vấn đề; với những điều chưa biết, mình sẵn sàng học hỏi để làm tốt hơn từng ngày.
-
-Mình là **sinh viên ngành Công nghệ thông tin**, chuyên ngành **Hệ thống thông tin**. **Hướng phát triển:** System Analyst, Business Analyst (BA) và Tester.
-
-> **Hiểu bài toán trước. Thiết kế lời giải sau.**
-
-<details>
-<summary><strong>✦ Một chút trải nghiệm thực tế của mình</strong></summary>
-
-Mình từng có cơ hội tham gia **kiểm thử hệ thống cùng một người anh**. Đây là trải nghiệm giúp mình làm quen với công việc kiểm thử trong thực tế và có thêm hứng thú với chất lượng phần mềm. Mình mong muốn tiếp tục học hỏi, tích lũy kinh nghiệm và đóng góp nhiều hơn trong các dự án tiếp theo.
-
-Mình quan tâm đến cách một nhu cầu thực tế được chuyển thành **yêu cầu rõ ràng, thiết kế hợp lý và những tiêu chí có thể kiểm chứng**. Với mình, một hệ thống tốt bắt đầu từ việc hiểu đúng vấn đề và người sử dụng.
-
-</details>
-
-<img src="assets/comic-divider.svg" width="100%" alt="Phân cách trang truyện manga." />
-
-<a id="cach-minh-lam-viec"></a>
-## 02 / Skill arcs — Phân tích, thiết kế & kiểm thử
-
-**Các vai trò mình có thể đảm nhiệm:**
+<h2><img src="assets/title-process.svg" height="38" alt="Từ yêu cầu đến sản phẩm" /></h2>
 
 <p align="center">
-  <img src="assets/roles-horizontal.svg" width="900" alt="System Analyst — Business Analyst — Tester. Ba vai trò: phân tích và thiết kế hệ thống; phân tích nghiệp vụ; kiểm thử phần mềm." />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-skills-dark.svg" /><img src="assets/orbit-skills.svg" width="100%" alt="Bốn bước mình làm được. Phân tích: use case, luồng, quy tắc nghiệp vụ. Thiết kế: cơ sở dữ liệu, giao diện. Phát triển: C#, Go, TypeScript, Flutter, React. Kiểm thử: kịch bản nghiệp vụ, phân quyền, dữ liệu sai." /></picture>
 </p>
-
-**Những kỹ năng mình đang vận dụng và rèn luyện:**
-
-- **Phân tích & thiết kế hệ thống:** vẽ sơ đồ, xây dựng use case và làm rõ luồng chức năng.
-- **SQL:** vận dụng kiến thức đã học để làm việc với dữ liệu và hỗ trợ tìm hiểu hệ thống.
-- **Đọc & review code:** tìm hiểu logic xử lý, đối chiếu với yêu cầu và hỗ trợ phân tích, kiểm thử; tiếp tục trau dồi lập trình theo nhu cầu từng dự án.
-- **Phối hợp làm việc:** lắng nghe, trao đổi rõ ràng và giữ tinh thần cầu thị khi nhận góp ý.
 
 <p align="center">
-  <img src="assets/system-flow.svg" width="720" alt="Quy trình: Hiểu nhu cầu → Phân tích yêu cầu → Thiết kế hệ thống → Kiểm thử và kiểm chứng." />
+  <img src="assets/tech-csharp.svg" width="108" alt="C#" />
+  <img src="assets/tech-java.svg" width="108" alt="Java" />
+  <img src="assets/tech-typescript.svg" width="108" alt="TypeScript" />
+  <img src="assets/tech-html.svg" width="108" alt="HTML" />
+  <img src="assets/tech-go.svg" width="108" alt="Go" />
+  <img src="assets/tech-dart.svg" width="108" alt="Dart" />
+  <img src="assets/tech-flutter.svg" width="108" alt="Flutter" />
+  <img src="assets/tech-react.svg" width="108" alt="React" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-threejs-dark.svg" /><img src="assets/tech-threejs.svg" width="108" alt="Three.js" /></picture>
+  <img src="assets/tech-nodejs.svg" width="108" alt="Node.js" />
+  <img src="assets/tech-aspnet.svg" width="108" alt="ASP.NET Core" />
+  <img src="assets/tech-sqlserver.svg" width="108" alt="SQL Server" />
+  <img src="assets/tech-postgresql.svg" width="108" alt="PostgreSQL" />
 </p>
 
-<details>
-<summary><strong>✦ Xem chi tiết phạm vi công việc & cách mình tiếp cận bài toán</strong></summary>
-
-| Vai trò | Phạm vi công việc |
-| :--- | :--- |
-| **System Analyst** | Phân tích và thiết kế hệ thống; mô hình hóa luồng xử lý, dữ liệu và tương tác giữa các thành phần. |
-| **Business Analyst (BA)** | Làm rõ nhu cầu và yêu cầu nghiệp vụ; mô tả quy trình, use case / user story và tiêu chí chấp nhận. |
-| **Tester** | Phân tích yêu cầu để xây dựng kịch bản, test case; kiểm thử chức năng, kiểm thử hồi quy và ghi nhận lỗi rõ ràng. |
-
-1. **Hiểu** — làm rõ vấn đề, người dùng và mục tiêu.
-2. **Phân tích** — xác định yêu cầu, quy tắc nghiệp vụ và các tình huống sử dụng.
-3. **Thiết kế** — tổ chức luồng xử lý, dữ liệu và các thành phần hệ thống.
-4. **Kiểm chứng** — xây dựng test case, kiểm tra kết quả và đối chiếu với yêu cầu.
-
-</details>
-
-<img src="assets/comic-divider.svg" width="100%" alt="Phân cách trang truyện manga." />
-
-<a id="repo-ca-nhan"></a>
-## 03 / Project arcs — Mỗi repo, một câu chuyện
-
-Các repo dưới đây là không gian thực hành của mình với những bài toán khác nhau. **Phần mình tập trung đóng góp là phân tích hệ thống, xây dựng use case và làm rõ các luồng chức năng.**
-
-### ✦ Đồ án chuyên ngành — Dự án trọng tâm
+<h2><img src="assets/title-helpdesk.svg" height="38" alt="Đồ án chuyên ngành: IT Helpdesk" /></h2>
 
 <p align="center">
-  <a href="https://github.com/Vinh-205/Specialized-Project-DACN"><img src="assets/project-dacn-featured.svg" width="900" alt="Đồ án chuyên ngành — Specialized-Project-DACN: quản lý chẩn đoán và giải pháp sự cố máy tính. Dự án trọng tâm. Mở repository." /></a>
+  <a href="https://github.com/Vinh-205/Specialized-Project-DACN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-helpdesk-dark.svg" /><img src="assets/orbit-helpdesk.svg" width="100%" alt="IT Helpdesk: phiếu sửa chữa đi qua bốn trạng thái Chờ khám, Đang kiểm tra, Đang sửa chữa, Hoàn thành. Mở mã nguồn." /></picture></a>
 </p>
 
-**[Specialized-Project-DACN — Quản lý chẩn đoán và giải pháp sự cố máy tính](https://github.com/Vinh-205/Specialized-Project-DACN)** là đồ án chuyên ngành mình ưu tiên giới thiệu. Hệ thống sử dụng **ASP.NET Core MVC, SQL Server** và tích hợp mô hình AI hỗ trợ xử lý sự cố.
-
-### Các dự án trong môn học
-
-Những repo dưới đây được thực hiện trong các môn học, giúp mình thực hành và củng cố kiến thức:
+Website quản lý sửa chữa máy tính, có **AI gợi ý mã lỗi**. Mình **làm cá nhân, từ phân tích đến kiểm thử**.
 
 <p align="center">
-  <a href="https://github.com/Vinh-205/Roll-Call"><img src="assets/project-roll-call.svg" width="390" alt="Roll-Call — ứng dụng điểm danh sinh viên; QR, GPS và phân quyền. Mở repository." /></a>
-  <a href="https://github.com/Vinh-205/Motion"><img src="assets/project-motion.svg" width="390" alt="Motion — ứng dụng giám sát dấu hiệu té ngã và hỗ trợ SOS. Mở repository." /></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-rules-dark.svg" /><img src="assets/orbit-rules.svg" width="100%" alt="Bốn quy tắc đã kiểm thử. Thiếu tồn kho thì không xuất được linh kiện. Không được giao ca thì không xác minh được nguyên nhân. Thiếu bằng chứng kiểm tra lại thì không xác minh được nguyên nhân. Đã đánh giá một lần thì không gửi đè lần hai." /></picture>
 </p>
-<p align="center">
-  <a href="https://github.com/Vinh-205/Anti-theft"><img src="assets/project-anti-theft-chong-trom.svg" width="390" alt="Anti-theft — bài thực hành cảnh báo chống trộm bằng cảm biến chuyển động. Mở repository." /></a>
-</p>
-
-<details>
-<summary><strong>✦ Xem bài toán & điểm đáng chú ý của từng dự án</strong></summary>
-
-| Dự án | Bài toán | Điểm đáng xem |
-| :--- | :--- | :--- |
-| **[Specialized-Project-DACN](https://github.com/Vinh-205/Specialized-Project-DACN)** · Đồ án chuyên ngành | Quản lý chẩn đoán và giải pháp sự cố máy tính. | Ứng dụng ASP.NET Core MVC, dữ liệu SQL Server và tích hợp mô hình AI hỗ trợ xử lý sự cố. |
-| **[Roll-Call](https://github.com/Vinh-205/Roll-Call)** | Ứng dụng điểm danh sinh viên. | Phân quyền Admin / Giảng viên / Sinh viên; điểm danh QR kết hợp GPS; quy trình gửi và duyệt giải trình. |
-| **[Motion](https://github.com/Vinh-205/Motion)** | Ứng dụng giám sát dấu hiệu té ngã và hỗ trợ SOS trên Android. | Luồng phát hiện → xác nhận → cảnh báo; liên hệ khẩn cấp; kết nối ứng dụng với backend. |
-| **[Anti-theft](https://github.com/Vinh-205/Anti-theft)** | Bài thực hành cảnh báo chống trộm bằng cảm biến chuyển động. | Dữ liệu gia tốc, ngưỡng phát hiện, trạng thái cảnh báo và giao diện Flutter. |
-
-</details>
-
-**Công nghệ xuất hiện trong các repo:** `Flutter` · `Dart` · `C#` · `ASP.NET Core` · `SQL Server` · `Node.js` · `PostgreSQL`
-
-Mình tiếp cận các công nghệ theo nhu cầu dự án; trọng tâm của mình là **hiểu nghiệp vụ, thiết kế hệ thống và kiểm chứng giải pháp**.
-
-↗ **[Xem tất cả repository của mình](https://github.com/Vinh-205?tab=repositories)**
-
-<img src="assets/comic-divider.svg" width="100%" alt="Phân cách trang truyện manga." />
-
-<a id="ket-noi"></a>
-## 04 / Next chapter — Cùng kết nối nhé!
 
 <p align="center">
-  <a href="https://zalo.me/0979190927"><img src="assets/contact-comic.svg" width="720" alt="Liên hệ Vĩnh: 0979 190 927 — Phone, Zalo, WhatsApp. Mở Zalo." /></a>
+  <a href="https://github.com/Vinh-205/Specialized-Project-DACN"><strong>Mã nguồn</strong></a> ·
+  <a href="https://github.com/Vinh-205/Specialized-Project-DACN/blob/main/KiemThu-HTTP/http_workflow_main.py">Kịch bản kiểm thử 56 bước</a> ·
+  <a href="https://github.com/Vinh-205/Specialized-Project-DACN/blob/main/KiemThu-HTTP/ket_qua_http_source_chinh.json">Kết quả đạt cả 56 bước</a>
 </p>
-
-Mình có thể tham gia dự án ở vai trò **System Analyst, Business Analyst (BA) hoặc Tester**. Rất vui được trao đổi về nghiệp vụ, thiết kế hệ thống và kiểm thử những ứng dụng giải quyết nhu cầu thực tế.
-
-| Kênh | Kết nối với mình |
-| :--- | :--- |
-| **Phone** | 0979 190 927 |
-| **Email** | [tuanvinh05062005@gmail.com](mailto:tuanvinh05062005@gmail.com) |
-| **Zalo** | [0979 190 927](https://zalo.me/0979190927) |
-| **WhatsApp** | [+84 979 190 927](https://wa.me/84979190927) |
-| **GitHub** | [@Vinh-205](https://github.com/Vinh-205) |
-
-<!-- CV / demo / tài liệu minh chứng: để trống, bổ sung khi có. -->
 
 <p align="center">
-  <img src="assets/next-chapter-motion.svg" width="720" alt="Next chapter: Better systems. Vinh-205 — Understand. Design. Verify." />
+  <img src="assets/tag-aspnet8.svg" height="28" alt="ASP.NET Core 8" />
+  <img src="assets/tag-efcore.svg" height="28" alt="EF Core" />
+  <img src="assets/tag-sqlserver.svg" height="28" alt="SQL Server" />
+  <img src="assets/tag-onnx.svg" height="28" alt="ONNX Runtime" />
+  <img src="assets/tag-mlnet.svg" height="28" alt="ML.NET" />
 </p>
+
+<h2><img src="assets/title-others.svg" height="38" alt="Dự án khác" /></h2>
+
+<p align="center">
+  <a href="https://github.com/MinhVu309/veilnet-vpn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-veilnet-dark.svg" /><img src="assets/orbit-veilnet.svg" width="270" alt="VeilNet VPN: gói tin chạy theo vành đai quanh hành tinh. Mở mã nguồn." /></picture></a>
+  <a href="https://github.com/Vinh-205/Motion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-motion-dark.svg" /><img src="assets/orbit-motion.svg" width="270" alt="Motion: phát hiện té ngã, gửi SOS. Mở mã nguồn." /></picture></a>
+  <a href="https://github.com/Vinh-205/Roll-Call"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orbit-roll-call-dark.svg" /><img src="assets/orbit-roll-call.svg" width="270" alt="Roll-Call: điểm danh bằng QR và GPS. Mở mã nguồn." /></picture></a>
+</p>
+
+- **Motion**, **mình tự xây dựng**, Flutter và Node.js. Có [bản cài thử cho Android](https://github.com/Vinh-205/Motion/releases/tag/v1.1.6-test.12).
+- **Roll-Call**, **mình tự xây dựng**, Flutter và TypeScript. Có [bản phát hành cho Android](https://github.com/Vinh-205/Roll-Call/releases/tag/v1.2.3).
+- **VeilNet VPN**, **đồ án kết thúc học phần, nhóm 5 người**, Go và React. Mình làm [web quản trị](https://github.com/MinhVu309/veilnet-vpn/pull/58), [client mã hóa](https://github.com/MinhVu309/veilnet-vpn/pull/39) và [client Windows](https://github.com/MinhVu309/veilnet-vpn/pull/83).
+
+<p align="center"><a href="mailto:tuanvinh05062005@gmail.com"><strong>Viết cho mình qua email</strong></a> hoặc <a href="https://zalo.me/0979190927"><strong>nhắn Zalo</strong></a></p>
