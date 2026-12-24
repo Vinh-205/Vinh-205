@@ -39,19 +39,23 @@
 </p>
 
 <p align="center">
-  <img src="assets/tech-csharp.svg" width="108" alt="C#" />
-  <img src="assets/tech-java.svg" width="108" alt="Java" />
-  <img src="assets/tech-typescript.svg" width="108" alt="TypeScript" />
-  <img src="assets/tech-html.svg" width="108" alt="HTML" />
-  <img src="assets/tech-go.svg" width="108" alt="Go" />
-  <img src="assets/tech-dart.svg" width="108" alt="Dart" />
-  <img src="assets/tech-flutter.svg" width="108" alt="Flutter" />
-  <img src="assets/tech-react.svg" width="108" alt="React" />
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-threejs-dark.svg" /><img src="assets/tech-threejs.svg" width="108" alt="Three.js" /></picture>
-  <img src="assets/tech-nodejs.svg" width="108" alt="Node.js" />
-  <img src="assets/tech-aspnet.svg" width="108" alt="ASP.NET Core" />
-  <img src="assets/tech-sqlserver.svg" width="108" alt="SQL Server" />
-  <img src="assets/tech-postgresql.svg" width="108" alt="PostgreSQL" />
+  <img src="assets/tech-csharp.svg" width="88" alt="C#" />
+  <img src="assets/tech-java.svg" width="88" alt="Java" />
+  <img src="assets/tech-python.svg" width="88" alt="Python" />
+  <img src="assets/tech-javascript.svg" width="88" alt="JavaScript" />
+  <img src="assets/tech-typescript.svg" width="88" alt="TypeScript" />
+  <img src="assets/tech-go.svg" width="88" alt="Go" />
+  <img src="assets/tech-dart.svg" width="88" alt="Dart" />
+  <img src="assets/tech-kotlin.svg" width="88" alt="Kotlin" />
+  <img src="assets/tech-html.svg" width="88" alt="HTML" />
+  <img src="assets/tech-css.svg" width="88" alt="CSS" />
+  <img src="assets/tech-react.svg" width="88" alt="React" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-threejs-dark.svg" /><img src="assets/tech-threejs.svg" width="88" alt="Three.js" /></picture>
+  <img src="assets/tech-flutter.svg" width="88" alt="Flutter" />
+  <img src="assets/tech-nodejs.svg" width="88" alt="Node.js" />
+  <img src="assets/tech-aspnet.svg" width="88" alt="ASP.NET Core" />
+  <img src="assets/tech-sqlserver.svg" width="88" alt="SQL Server" />
+  <img src="assets/tech-postgresql.svg" width="88" alt="PostgreSQL" />
 </p>
 
 <h2><img src="assets/title-helpdesk.svg" height="38" alt="Đồ án chuyên ngành: IT Helpdesk" /></h2>
